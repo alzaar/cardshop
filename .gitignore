@@ -38,5 +38,6 @@ coverage/
 
 # Misc
 *.local
+.worktrees/
 # End Generation Here
 ```
