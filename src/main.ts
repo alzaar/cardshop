@@ -1,16 +1,17 @@
 import express from "express";
-import { Request, Response } from "express";
+import "dotenv/config";
 
-import cartController from "./cart/cart.controller";
-import db from "./db";
+import { cardsController } from "./controllers";
+import { errorHandler } from "./utils";
 
-const PORT = 3000;
 const app = express();
 
 app.use(express.json());
 
-console.log(db);
+app.use("/cards", cardsController);
 
-app.get("/", cartController.viewCart);
+app.use(errorHandler);
 
-app.listen(3000, () => console.log(`Server is running on port: ${PORT}`));
+app.listen(process.env.SERVER_PORT, () =>
+  console.log(`Server is running on port: ${process.env.SERVER_PORT} 🚀`)
+);

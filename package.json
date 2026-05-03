@@ -11,10 +11,12 @@
   "license": "ISC",
   "dependencies": {
     "@types/express": "^5.0.6",
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "nodemon": "^3.1.11",
     "pg-promise": "^12.3.0",
     "ts-node": "^10.9.2",
-    "ts-node-dev": "^2.0.0"
+    "ts-node-dev": "^2.0.0",
+    "zod": "^4.1.13"
   }
 }

@@ -1,43 +1,49 @@
-# Node.js dependencies
+# Dependencies
 node_modules/
+
+# Package manager debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-package-lock.json
-yarn.lock
+pnpm-debug.log*
+lerna-debug.log*
 
-# Logs
-logs
+# Logs and runtime files
+logs/
 *.log
-logs/*
+*.pid
+*.pid.lock
+*.seed
 
-# Builds and Output
+# Build output and coverage
 dist/
 build/
+coverage/
+.nyc_output/
 *.tsbuildinfo
 
-# Environment variables
+# Environment files
 .env
 .env.*
+!.env.example
+!.env.sample
 
-# OS-specific files
+# Tooling caches
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+
+# OS files
 .DS_Store
 Thumbs.db
 
-# Editor directories and files
+# Editor files
 .vscode/
 .idea/
 *.sublime-workspace
 *.swp
 
-# TypeScript cache
-*.tsbuildinfo
-
-# Coverage
-coverage/
-
-# Misc
+# Local-only files
 *.local
 .worktrees/
-# End Generation Here
-```
